@@ -1,0 +1,257 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>2027 서울 매력일자리</title>
+<meta name="claude:search" content="40세 이상 내담자 상담용 2027년 서울 매력일자리 검색 웹앱. 나이, 성별, 보유 자격증, 분야, 지역, 필수요건, 근로시간으로 사업을 거른다. 추천 목록을 담아 내담자용 안내문을 복사한다.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* layout: 머리글 / 고정 검색줄 / 필터 | 결과(리스트·카드) | 미리보기 */
+:root{--bg:#f7f6f4;--card:#fff;--fg:#2f3033;--mute:#63636a;--line:#e3dfd8;--brand:#f89c1f;--onbrand:#201400;--ac:#8f4700;--soft:#fff1dc;--ok:#0f6b4a;--okbg:#e0f2ea;--warn:#8a4b00;--warnbg:#fde8c4;--top:#fff;--bot:#ece9e3;--edge:#b9b3a8;--fs:16px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1b1d;--card:#262628;--fg:#f0f0f2;--mute:#adadb4;--line:#3b3b3f;--ac:#ffb454;--soft:#3a2a12;--ok:#7fd6b0;--okbg:#14352a;--warn:#f5c36b;--warnbg:#43300d;--top:#3a3a3e;--bot:#2c2c2f;--edge:#0e0e10;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1b1d;--card:#262628;--fg:#f0f0f2;--mute:#adadb4;--line:#3b3b3f;--ac:#ffb454;--soft:#3a2a12;--ok:#7fd6b0;--okbg:#14352a;--warn:#f5c36b;--warnbg:#43300d;--top:#3a3a3e;--bot:#2c2c2f;--edge:#0e0e10;color-scheme:dark}
+html{font-size:var(--fs)}
+html.big{--fs:19px}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:1rem/1.55 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:1560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:var(--brand);color:var(--onbrand)}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:14px}
+h1{font-size:1.4rem;line-height:1.3;margin:0}
+header p{margin:0;font-size:.9rem}
+h2{font-size:1.2rem;line-height:1.4;margin:8px 0 4px}
+button,input,select,textarea{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;min-height:44px;max-width:100%}
+button{cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--ac);outline-offset:1px}
+button[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--card);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+.sbar .wrap{padding-block:8px}
+#q{flex:1 1 240px;min-width:0}
+#reset{border:2px solid var(--brand);font-weight:700;color:var(--ac)}
+.quick{margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chips button{border-radius:99px;font-size:.9rem;padding:2px 14px}
+.chips em{font-style:normal;opacity:.7;margin-left:4px;font-size:.85em}
+.lab{font-weight:700;font-size:.85rem;color:var(--mute)}
+#count{margin:12px 0 0;font-weight:700}
+#count span{font-weight:400;color:var(--mute)}
+.lay{display:grid;grid-template-columns:270px minmax(0,1fr);gap:16px;align-items:start;padding-block:10px 32px}
+.side{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.side>summary{font-weight:700;cursor:pointer;min-height:32px}
+.side label{display:block;margin-top:10px}
+.side label input,.side label select{display:block;width:100%;margin-top:2px}
+.side .lab{display:block;margin:14px 0 6px;border-bottom:1px solid var(--line)}
+.side .lab.s{margin:0}
+.side .chips button{font-size:.85rem;padding:2px 10px}
+.hint{font-size:.85rem;color:var(--mute);margin:6px 0}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tag{font-size:.8rem;padding:0 8px;border-radius:6px;background:var(--soft);font-weight:700}
+.tag.y{background:var(--okbg);color:var(--ok)}
+.tag.c{background:var(--warnbg);color:var(--warn)}
+.item{position:relative;background:var(--card);cursor:pointer}
+.item[aria-current="true"]{background:var(--soft)}
+.open-btn{all:unset;cursor:pointer;font-weight:700;line-height:1.45}
+.open-btn:focus-visible{outline:3px solid var(--ac)}
+.star{border:0;background:none;font-size:1.3rem;color:var(--ac);min-width:44px;padding:0}
+.star[aria-pressed="true"]{background:none;color:var(--brand)}
+.table .req i{display:block}
+.meta{color:var(--mute);font-size:.88rem;display:flex;flex-wrap:wrap;gap:0 10px}
+.req i{font-style:normal;font-weight:700;color:var(--ac);margin-right:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:10px}
+.cards .item{border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.cards .item[aria-current="true"]{border-color:var(--brand)}
+.cards .tags{padding-right:40px}
+.cards .star{position:absolute;top:2px;right:2px}
+.table{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.table .item,.th{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1fr) 3.2em 2.6em;gap:8px;align-items:center;padding:8px 10px 8px 2px;border-bottom:1px solid var(--line)}
+.th{background:var(--soft);font-size:.85rem;font-weight:700;color:var(--ac)}
+.table .req{font-size:.9rem}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+#detail{display:none;position:fixed;inset:0;z-index:8;overflow:auto;background:var(--card);padding:calc(env(safe-area-inset-top,0px) + 12px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 24px) max(16px,env(safe-area-inset-left,0px))}
+#detail.open{display:block}
+.note{background:var(--warnbg);color:var(--warn);padding:10px 12px;border-radius:8px}
+.check{background:var(--soft);border-radius:8px;padding:10px 12px;margin:10px 0}
+.check b{display:block}
+dl{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:4px 10px;margin:12px 0;padding-block:12px;border-block:1px solid var(--line)}
+dt{color:var(--mute)}dd{margin:0;white-space:pre-line}
+h3{font-size:1rem;margin:16px 0 4px;color:var(--ac)}
+.text{white-space:pre-line;margin:0;max-width:65ch}
+.empty{padding:32px 16px;text-align:center;color:var(--mute)}
+textarea{width:100%;margin-bottom:10px}
+@media (min-width:1200px){
+ .lay{grid-template-columns:270px minmax(0,1fr) minmax(0,370px)}
+ #detail,#detail.open{display:block;position:sticky;inset:auto;top:calc(env(safe-area-inset-top,0px) + 70px);max-height:calc(100vh - 82px);z-index:1;border:1px solid var(--line);border-radius:12px;padding:16px}
+ #back{display:none}
+ .side{position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px);max-height:calc(100vh - 82px);overflow:auto}
+}
+@media (max-width:760px){
+ .lay{grid-template-columns:minmax(0,1fr)}
+ .sbar{position:static}
+ .th{display:none}
+ .table .item{grid-template-columns:44px minmax(0,1fr) auto auto;gap:2px 10px}
+ .table .item>.main{grid-column:2/-1}
+ .table .item>.req{grid-column:2}
+ .table .item>.num{font-size:.85rem;color:var(--mute)}
+}
+/* 3D 버튼 */
+button:not(.open-btn){border:1px solid var(--edge);border-radius:10px;background:linear-gradient(var(--top),var(--bot));box-shadow:0 4px 0 var(--edge),0 6px 10px rgba(0,0,0,.14);transform:translateY(0);transition:transform .08s,box-shadow .08s;margin-bottom:4px}
+.chips button:not(.open-btn){border-radius:99px}
+button:not(.open-btn):hover:not(:disabled){filter:brightness(1.04)}
+button:not(.open-btn):active:not(:disabled),button:not(.open-btn)[aria-pressed="true"]{transform:translateY(3px);box-shadow:0 1px 0 var(--edge),inset 0 2px 4px rgba(0,0,0,.3)}
+button:not(.open-btn)[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--card)}
+#youth,#reset{background:linear-gradient(#ffb54a,#f08c00);color:var(--onbrand);border-color:#a85f00;box-shadow:0 4px 0 #a85f00,0 6px 10px rgba(0,0,0,.14);font-weight:700}
+#youth[aria-pressed="true"]{background:var(--fg);color:var(--card);border-color:var(--fg);box-shadow:inset 0 2px 4px rgba(0,0,0,.3)}
+#reset:active{box-shadow:0 1px 0 #a85f00}
+button.star:not(.open-btn),button.star[aria-pressed]{background:linear-gradient(var(--top),var(--bot));color:var(--ac);border-color:var(--edge);min-height:40px}
+@media (prefers-reduced-motion:reduce){button{transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap">
+<header><div class="wrap">
+ <div><h1>40+ 경력전환 상담용 서울 매력일자리 2027</h1><p id="sum">불러오는 중…</p></div>
+ <div class="row">
+  <button data-view="table" aria-pressed="true">리스트 보기</button><button data-view="card" aria-pressed="false">카드 보기</button><button id="big" aria-pressed="false">큰 글씨</button>
+ </div>
+</div></header>
+<div class="sbar"><div class="wrap row">
+ <input id="q" type="search" autocomplete="off" placeholder="사업명, 업무, 자격증, 지역 검색" aria-label="검색">
+ <select id="sort" aria-label="정렬"><option value="no">연번순</option><option value="count">선발인원 많은 순</option><option value="month">시작월 빠른 순</option></select>
+ <button id="favs" aria-pressed="false">★ 추천 목록</button><button id="copyAll">추천 안내문 복사</button><button id="reset">↺ 초기화</button>
+</div></div>
+<div class="wrap">
+ <div class="chips quick"><button id="youth" aria-pressed="false">☐ 청년(18~39세) 내용 포함</button><span class="lab" id="youthNote"></span></div>
+ <div class="chips quick" id="quick"></div>
+ <div class="chips quick" id="act"></div>
+ <p id="count" aria-live="polite"></p>
+ <div class="lay">
+  <details class="side" id="side" open><summary>조건 필터</summary>
+   <span class="lab">내담자 조건 (저장 안 함)</span>
+   <label><span class="lab s">만 나이</span><input id="age" type="number" autocomplete="off" min="18" max="90" inputmode="numeric" placeholder="예: 52"></label>
+   <label><span class="lab s">성별</span><select id="sex" autocomplete="off"><option value="">선택 안 함</option><option value="f">여성</option><option value="m">남성</option></select></label>
+   <span class="lab">보유 자격증</span><div class="chips" id="lics"></div>
+   <p class="hint">고르면 ‘필수 자격 없음’과 그 자격을 인정하는 사업만 남습니다.</p>
+   <span class="lab">분야</span><div class="chips" id="cats"></div>
+   <span class="lab">일자리 조건</span>
+   <label><span class="lab s">지역</span><select id="area" autocomplete="off"></select></label>
+   <label><span class="lab s">필수요건</span><select id="rt" autocomplete="off"><option value="">전체</option><option value="none">필수 자격 없음</option><option value="lic">자격증 필요</option><option value="exp">경력·교육·기타 필요</option><option value="chk">원문 확인</option></select></label>
+   <label><span class="lab s">근로시간</span><select id="hours" autocomplete="off"><option value="">전체</option><option value="full">1일 8시간 이상</option><option value="part">단시간 포함</option></select></label>
+   <label><span class="lab s">근로 시작월</span><select id="month" autocomplete="off"></select></label>
+  </details>
+  <section><div id="out"></div><div id="list"></div></section>
+  <article id="detail" aria-label="사업 상세"></article>
+ </div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LIC={js:'직업상담사',sw:'사회복지사',edu:'보육교사·교원',le:'평생교육사',sp:'특수교사·재활사',rn:'간호사',na:'간호조무사',yo:'요양보호사',com:'컴활·ITQ·MOS'};
+const RT={none:'필수 자격 없음',lic:'자격증 필요',exp:'요건 있음',chk:'원문 확인'};
+const FIELDS=['q','age','sex','rt','hours','area','month'];
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let youth=false,data=[],cur=null,shown=[],cat='',view=store.get('view','table');
+const mine=new Set(),fav=new Set(store.get('fav',[]));
+const on=id=>$(id).getAttribute('aria-pressed')==='true';
+const press=(el,v)=>el.setAttribute('aria-pressed',v);
+const age=()=>{const a=parseInt($('age').value,10);return a>=18?a:null};
+const range=d=>d.lo&&d.hi?`만 ${d.lo}~${d.hi}세`:d.lo?`만 ${d.lo}세 이상`:'나이 제한 표기 없음';
+function ageOk(d){const a=age();if(a)return (!d.lo||a>=d.lo)&&(!d.hi||a<=d.hi);return youth||!d.hi||d.hi>=40}
+function tags(d){return `${d.hi&&d.hi<40?'<span class="tag c">청년 전용</span>':''}<span class="tag">${esc(d.cat)}</span><span class="tag ${!d.hi||d.hi>=50?'y':'c'}">${range(d)}</span>${d.female?'<span class="tag c">여성만</span>':''}${d.part?'<span class="tag">단시간</span>':''}${d.note?'<span class="tag c">원문 확인</span>':''}`}
+const star=d=>`<button class="star" aria-label="추천에 담기: ${esc(d.name)}" aria-pressed="false" data-star="${d.no}">${fav.has(d.no)?'★':'☆'}</button>`;
+const req=d=>`<span class="req"><i>${RT[d.rt]}</i>${d.rt==='none'?'':esc(d.rx)}</span>`;
+const card=d=>`<div class="item" data-no="${d.no}">${star(d)}<span class="tags">${tags(d)}</span><button class="open-btn">${esc(d.name)}</button>${req(d)}<span class="meta"><span>${esc(d.org)} ${esc(d.dept)}</span><span>${d.count}명</span><span>${d.month}월 시작</span></span></div>`;
+const line=d=>`<div class="item" data-no="${d.no}">${star(d)}<div class="main"><button class="open-btn">${esc(d.name)}</button><div class="meta"><span>${esc(d.org)} ${esc(d.dept)}</span><span>${range(d)}</span>${d.female?'<span>여성만</span>':''}${d.note?'<span>원문 확인</span>':''}</div></div>${req(d)}<span class="num">${d.count}명</span><span class="num">${d.month}월</span></div>`;
+// skip: 해당 조건을 빼고 거른다 (칩에 표시할 건수 계산용)
+function pass(d,skip){
+ const h=$('hours').value;
+ return ageOk(d)&&!($('sex').value==='m'&&d.female)&&(skip==='lic'||!mine.size||d.rt==='none'||d.lic.some(l=>mine.has(l)))&&
+  (skip==='cat'||!cat||d.cat===cat)&&(!$('rt').value||d.rt===$('rt').value)&&(!h||(h==='part')===d.part)&&
+  (!$('area').value||d.area===$('area').value)&&(!$('month').value||String(d.month)===$('month').value)&&
+  $('q').value.toLowerCase().split(/\s+/).filter(Boolean).every(w=>d._s.includes(w))}
+const QUICK=[['필수 자격 없음','rt','none'],['직업상담사 보유','lic','js'],['사회복지사 보유','lic','sw'],['단시간 근무','hours','part'],['3월 시작','month','3']];
+const qOn=([,k,v])=>k==='lic'?mine.has(v):$(k).value===v;
+function qCount([,k,v]){const save=k==='lic'?null:$(k).value;if(save!==null)$(k).value='';
+ const n=data.filter(d=>pass(d,k)&&(k==='lic'?d.rt==='none'||d.lic.some(l=>l===v||mine.has(l)):k==='hours'?d.part:String(d[k])===v)).length;if(save!==null)$(k).value=save;return n}
+function actives(){const a=[];const t=id=>$(id).selectedOptions[0].textContent;
+ if($('q').value.trim())a.push(['q','검색: '+$('q').value.trim()]);if(age())a.push(['age',`만 ${age()}세`]);
+ for(const k of ['sex','area','rt','hours','month'])if($(k).value)a.push([k,t(k)]);
+ if(cat)a.push(['cat',cat]);for(const l of mine)a.push(['lic:'+l,LIC[l]]);if(youth&&!age())a.push(['youth','청년 전용 포함']);return a}
+function render(){
+ const fv=on('favs');
+ shown=data.filter(d=>fv?fav.has(d.no):pass(d));
+ const s=$('sort').value;shown.sort((a,b)=>s==='count'?b.count-a.count||a.no-b.no:a[s]-b[s]||a.no-b.no);
+ $('favs').textContent=`★ 추천 목록 ${fav.size}`;$('copyAll').disabled=!fav.size;
+ const n=shown.reduce((t,d)=>t+(d.no===8&&(age()?age()>=40:!youth)?1:d.count),0);
+ $('count').innerHTML=fv?`추천 목록 ${shown.length}개 <span>· 필터와 관계없이 담은 사업 전체</span>`:`지원 검토 대상 ${shown.length}개 <span>· 선발 ${n}명</span>`;
+ $('quick').innerHTML='<span class="lab">빠른 조건</span>'+QUICK.map((c,i)=>`<button data-i="${i}" aria-pressed="${qOn(c)}">${c[0]}<em>${qCount(c)}</em></button>`).join('');
+ const a=actives();$('act').innerHTML='<span class="lab">적용 중</span>'+(a.map(([k,v])=>`<button data-k="${k}" aria-label="${esc(v)} 조건 해제">${esc(v)} ✕</button>`).join('')||'<span class="lab">없음</span>');
+ const cats=[...new Set(data.map(d=>d.cat))];
+ $('cats').innerHTML=cats.map(c=>`<button data-c="${c}" aria-pressed="${c===cat}">${c}<em>${data.filter(d=>pass(d,'cat')&&d.cat===c).length}</em></button>`).join('');
+ $('youth').disabled=!!age();press($('youth'),!age()&&youth);$('youth').textContent=(!age()&&youth?'☑':'☐')+' 청년(18~39세) 내용 포함';
+ $('youthNote').textContent=age()?'나이를 입력해 그 나이에 맞춰 보여 줍니다':youth?'청년 전용 사업까지 보는 중':'청년 전용 사업은 제외하고 보는 중';
+ document.querySelectorAll('[data-l]').forEach(b=>press(b,mine.has(b.dataset.l)));
+ document.querySelectorAll('[data-view]').forEach(b=>press(b,b.dataset.view===view));
+ const empty='<p class="empty">조건에 맞는 사업이 없습니다. 위의 ‘적용 중’ 조건을 지우거나 ‘초기화’를 눌러 보세요.</p>';
+ $('list').className=shown.length&&view==='card'?'cards':shown.length?'table':'';
+ $('list').innerHTML=!shown.length?empty:view==='card'?shown.map(card).join(''):'<div class="th"><span></span><span>사업명</span><span>필수요건</span><span class="num">인원</span><span class="num">시작</span></div>'+shown.map(line).join('');
+ $('list').querySelectorAll('[data-star]').forEach(b=>press(b,fav.has(+b.dataset.star)));
+ if(!shown.some(d=>d.no===cur)){cur=shown[0]?.no??null;$('detail').classList.remove('open')}
+ mark();detail();
+}
+function mark(){$('list').querySelectorAll('.item').forEach(b=>b.setAttribute('aria-current',+b.dataset.no===cur))}
+function toggleFav(no){fav.has(no)?fav.delete(no):fav.add(no);store.set('fav',[...fav]);const t=$('detail').scrollTop;render();$('detail').scrollTop=t}
+function summary(d){return `■ ${d.name}
+- 기관: ${d.org} ${d.dept}
+- 선발: ${d.count}명
+- 참여대상: ${d.who}
+- 근로조건: ${d.cond}
+- 급여: ${d.pay}
+- 근로기간: ${d.period}
+- 근로장소: ${d.place}
+- 자격요건:
+${d.req}
+- 문의: ${d.contact}`+(d.note?`\n※ 확인 필요: ${d.note}`:'')}
+function copy(btn,text){const fail=()=>{$('out').innerHTML='<p class="hint">자동 복사가 되지 않았습니다. 아래 글을 직접 복사하세요.</p><textarea rows="10" aria-label="안내문"></textarea>';const t=$('out').querySelector('textarea');t.value=text;$('detail').classList.remove('open');t.scrollIntoView({block:'center'});t.select()};
+ const label=btn.textContent;try{navigator.clipboard.writeText(text).then(()=>{btn.textContent='복사했습니다';setTimeout(()=>btn.textContent=label,1500)},fail)}catch(e){fail()}}
+function detail(){
+ const d=data.find(x=>x.no===cur),el=$('detail');
+ if(!d){el.innerHTML='<p class="empty">표시할 사업이 없습니다.</p>';return}
+ const row=(t,v)=>`<dt>${t}</dt><dd>${esc(v)}</dd>`,sec=(t,v)=>`<h3>${t}</h3><p class="text">${esc(v)}</p>`;
+ el.innerHTML=`<div class="row"><button id="back">← 목록</button><button id="star" aria-pressed="${fav.has(d.no)}">${fav.has(d.no)?'★ 추천에 담음':'☆ 추천에 담기'}</button><button id="copy">이 사업 안내문 복사</button></div>
+ <div class="tags">${tags(d)}</div><h2>${esc(d.name)}</h2><div class="meta"><span>연번 ${d.no}</span><span>${esc(d.type)}</span><span>${esc(d.orgType)} · ${esc(d.org)} ${esc(d.dept)}</span></div>
+ ${d.note?`<p class="note">확인 필요: ${esc(d.note)}</p>`:''}
+ <div class="check"><b>상담 시 먼저 확인</b>나이: ${range(d)}<br>필수요건: ${esc(d.rx)}${d.female?'<br>성별: 여성만 지원':''}</div>
+ <dl>${row('선발인원',d.count+'명')}${row('참여대상',d.who)}${row('근로조건',d.cond)}${row('급여',d.pay)}${row('근로기간',d.period)}${row('근로장소',d.place)}${row('문의처',d.contact)}</dl>
+ ${sec('자격요건 원문',d.req)}${sec('이러한 일을 합니다',d.work)}${sec('사업 설명',d.desc)}`;
+ $('back').onclick=()=>el.classList.remove('open');
+ $('star').onclick=()=>toggleFav(d.no);
+ $('copy').onclick=e=>copy(e.target,'[2027 서울 매력일자리]\n'+summary(d));
+}
+function show(no){cur=no;mark();detail();$('detail').scrollTop=0;$('detail').classList.add('open')}
+$('list').onclick=e=>{const s=e.target.closest('[data-star]');if(s){toggleFav(+s.dataset.star);return}const b=e.target.closest('.item');if(b)show(+b.dataset.no)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('detail').classList.remove('open');return}
+ if(!['ArrowUp','ArrowDown'].includes(e.key)||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||!matchMedia('(min-width:1200px)').matches||$('detail').contains(e.target))return;
+ const i=shown.findIndex(d=>d.no===cur),d=shown[i+(e.key==='ArrowDown'?1:-1)];if(!d)return;e.preventDefault();show(d.no);$('list').querySelector(`.item[data-no="${d.no}"]`).scrollIntoView({block:'nearest'})});
+function reset(){for(const k of FIELDS)$(k).value='';$('sort').value='no';cat='';mine.clear();youth=false;press($('favs'),false);$('out').innerHTML='';$('detail').classList.remove('open');cur=null;render()}
+function clearOne(k){if(k.startsWith('lic:'))mine.delete(k.slice(4));else if(k==='cat')cat='';else if(k==='youth')youth=false;else $(k).value='';render()}
+const flip=l=>{mine.has(l)?mine.delete(l):mine.add(l);render()};
+$('reset').onclick=reset;
+$('act').onclick=e=>{const b=e.target.closest('[data-k]');if(b)clearOne(b.dataset.k)};
+$('quick').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const c=QUICK[b.dataset.i],[,k,v]=c;press($('favs'),false);if(k==='lic')flip(v);else{$(k).value=qOn(c)?'':v;render()}};
+$('cats').onclick=e=>{const b=e.target.closest('[data-c]');if(b){cat=cat===b.dataset.c?'':b.dataset.c;press($('favs'),false);render()}};
+$('lics').innerHTML=Object.entries(LIC).map(([k,v])=>`<button data-l="${k}" aria-pressed="false">${v}</button>`).join('');
+$('lics').onclick=e=>{const l=e.target.dataset.l;if(l){press($('favs'),false);flip(l)}};
+$('youth').onclick=()=>{youth=!youth;press($('favs'),false);render()};
+for(const id of ['favs'])$(id).onclick=()=>{press($(id),!on(id));render()};
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;store.set('view',view);render()});
+const setBig=v=>{document.documentElement.classList.toggle('big',v);press($('big'),v)};
+$('big').onclick=()=>{setBig(!on('big'));store.set('big',on('big'))};setBig(store.get('big',false));
+for(const k of ['q','age'])$(k).oninput=()=>{press($('favs'),false);render()};
+for(const k of ['sex','rt','hours','area','month'])$(k).onchange=()=>{press($('favs'),false);render()};
+$('sort').onchange=render;
+$('copyAll').onclick=e=>copy(e.target,'[2027 서울 매력일자리 추천 사업]\n\n'+data.filter(d=>fav.has(d.no)).map(summary).join('\n\n')+'\n\n※ 지원 전 모집공고 원문을 확인해 주세요.');
+if(matchMedia('(max-width:760px)').matches)$('side').open=false;
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{data=j;data.forEach(d=>d._s=[d.name,d.org,d.dept,d.who,d.req,d.work,d.desc,d.place,d.cat].join(' ').toLowerCase());
+ for(const [k,all] of [['area','전체'],['month','전체']]){const v=[...new Set(data.map(d=>d[k]))].sort((a,b)=>k==='month'?a-b:a.localeCompare(b,'ko'));$(k).innerHTML=`<option value="">${all}</option>`+v.map(x=>`<option value="${x}">${x}${k==='month'?'월 시작':''}</option>`).join('')}
+ $('sum').textContent=`전체 ${data.length}개 사업 · 처음에는 청년 전용을 빼고 보여 줍니다 · 지원 전 공고 원문을 확인하세요`;render()})
+.catch(()=>{$('sum').textContent='자료를 불러오지 못했습니다. 새로고침해 주세요.'});
+</script>
+
+</body></html>
