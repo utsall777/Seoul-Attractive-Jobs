@@ -4,9 +4,9 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* layout: 머리글 / 고정 검색줄 / 필터 | 결과(리스트·카드) | 미리보기 */
-:root{--bg:#f7f6f4;--card:#fff;--fg:#2f3033;--mute:#63636a;--line:#e3dfd8;--brand:#f89c1f;--onbrand:#201400;--ac:#8f4700;--soft:#fff1dc;--ok:#0f6b4a;--okbg:#e0f2ea;--warn:#8a4b00;--warnbg:#fde8c4;--top:#fff;--bot:#ece9e3;--edge:#b9b3a8;--fs:16px}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1b1d;--card:#262628;--fg:#f0f0f2;--mute:#adadb4;--line:#3b3b3f;--ac:#ffb454;--soft:#3a2a12;--ok:#7fd6b0;--okbg:#14352a;--warn:#f5c36b;--warnbg:#43300d;--top:#3a3a3e;--bot:#2c2c2f;--edge:#0e0e10;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1b1b1d;--card:#262628;--fg:#f0f0f2;--mute:#adadb4;--line:#3b3b3f;--ac:#ffb454;--soft:#3a2a12;--ok:#7fd6b0;--okbg:#14352a;--warn:#f5c36b;--warnbg:#43300d;--top:#3a3a3e;--bot:#2c2c2f;--edge:#0e0e10;color-scheme:dark}
+:root{--bg:#f4f6fc;--card:#fff;--fg:#17202e;--mute:#556070;--line:#dde2ec;--brand:#1d4ed8;--onbrand:#fff;--ac:#1d4ed8;--soft:#e8eefc;--ok:#0f6b4a;--okbg:#e0f2ea;--warn:#8a4b00;--warnbg:#fde8c4;--edge:#b7c1d6;--fs:16px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10141d;--card:#171d29;--fg:#e8ecf4;--mute:#a3adbd;--line:#2e3747;--brand:#2f5fd0;--ac:#8ab4ff;--soft:#222c42;--ok:#7fd6b0;--okbg:#14352a;--warn:#f5c36b;--warnbg:#43300d;--edge:#45557d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10141d;--card:#171d29;--fg:#e8ecf4;--mute:#a3adbd;--line:#2e3747;--brand:#2f5fd0;--ac:#8ab4ff;--soft:#222c42;--ok:#7fd6b0;--okbg:#14352a;--warn:#f5c36b;--warnbg:#43300d;--edge:#45557d;color-scheme:dark}
 html{font-size:var(--fs)}
 html.big{--fs:19px}
 *{box-sizing:border-box}
@@ -51,7 +51,9 @@ button[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:va
 .item[aria-current="true"]{background:var(--soft)}
 .open-btn{all:unset;cursor:pointer;font-weight:700;line-height:1.45}
 .open-btn:focus-visible{outline:3px solid var(--ac)}
-.star{border:0;background:none;font-size:1.3rem;color:var(--ac);min-width:44px;padding:0}
+.star{border:0;background:none;color:var(--ac);min-width:44px;padding:0}
+.sv{width:.95rem;height:.95rem;vertical-align:-.1em;fill:none;stroke:currentColor;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}
+.sv.on{fill:currentColor}
 .star[aria-pressed="true"]{background:none;color:var(--brand)}
 .table .req i{display:block}
 .meta{color:var(--mute);font-size:.88rem;display:flex;flex-wrap:wrap;gap:0 10px}
@@ -92,17 +94,30 @@ textarea{width:100%;margin-bottom:10px}
  .table .item>.req{grid-column:2}
  .table .item>.num{font-size:.85rem;color:var(--mute)}
 }
-/* 3D 버튼 */
-button:not(.open-btn){border:1px solid var(--edge);border-radius:10px;background:linear-gradient(var(--top),var(--bot));box-shadow:0 4px 0 var(--edge),0 6px 10px rgba(0,0,0,.14);transform:translateY(0);transition:transform .08s,box-shadow .08s;margin-bottom:4px}
+/* 네이비 버튼 */
+button:not(.open-btn):not(.star){border-color:var(--edge);color:var(--ac)}
 .chips button:not(.open-btn){border-radius:99px}
-button:not(.open-btn):hover:not(:disabled){filter:brightness(1.04)}
-button:not(.open-btn):active:not(:disabled),button:not(.open-btn)[aria-pressed="true"]{transform:translateY(3px);box-shadow:0 1px 0 var(--edge),inset 0 2px 4px rgba(0,0,0,.3)}
-button:not(.open-btn)[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--card)}
-#youth,#reset{background:linear-gradient(#ffb54a,#f08c00);color:var(--onbrand);border-color:#a85f00;box-shadow:0 4px 0 #a85f00,0 6px 10px rgba(0,0,0,.14);font-weight:700}
-#youth[aria-pressed="true"]{background:var(--fg);color:var(--card);border-color:var(--fg);box-shadow:inset 0 2px 4px rgba(0,0,0,.3)}
-#reset:active{box-shadow:0 1px 0 #a85f00}
-button.star:not(.open-btn),button.star[aria-pressed]{background:linear-gradient(var(--top),var(--bot));color:var(--ac);border-color:var(--edge);min-height:40px}
-@media (prefers-reduced-motion:reduce){button{transition:none!important}}
+button:not(.open-btn):not(.star):hover:not(:disabled){background:var(--soft)}
+button:not(.open-btn):not(.star)[aria-pressed="true"],#reset{background:var(--brand);border-color:var(--brand);color:var(--onbrand);font-weight:700}
+button:not(.open-btn):not(.star)[aria-pressed="true"]:hover,#reset:hover:not(:disabled){background:var(--brand);filter:brightness(1.15)}
+header button:not([aria-pressed="true"]){background:var(--card)}
+header button[aria-pressed="true"]{outline:2px solid var(--onbrand);outline-offset:-4px}
+/* 참고 앱 색감: 네이비 머리글 + 노란 띠 + 파랑 강조 + 분야별 색 */
+:root{--banner:#1b2f73;--banner-sub:#ccd7ff;--yellow:#ffc94a;--g1:#1d4ed8;--g2:#6d28d9;--g3:#0f766e;--g4:#b45309;--g5:#be185d;--g6:#15803d;--g7:#0369a1;--g8:#854d0e;--g9:#9f1239;--g10:#475569}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--banner:#223778;--g1:#8ab4ff;--g2:#c4a5ff;--g3:#5fd4c4;--g4:#f5b455;--g5:#ff8fbf;--g6:#6fdc95;--g7:#7dd3fc;--g8:#d6a35c;--g9:#fb7185;--g10:#b4c0d0}}
+:root[data-theme="dark"]{--banner:#223778;--g1:#8ab4ff;--g2:#c4a5ff;--g3:#5fd4c4;--g4:#f5b455;--g5:#ff8fbf;--g6:#6fdc95;--g7:#7dd3fc;--g8:#d6a35c;--g9:#fb7185;--g10:#b4c0d0}
+header{background:var(--banner);color:#fff;margin-top:12px;background:none}
+header .wrap{background:var(--banner);border-radius:14px;border-bottom:6px solid var(--yellow);padding:20px 24px;max-width:calc(1560px - 32px);margin-inline:max(16px,calc((100% - 1528px)/2))}
+header p{color:var(--banner-sub)}
+header button[aria-pressed="true"],header button:not(.open-btn):not(.star)[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:#17202e;outline:0}
+header button:not([aria-pressed="true"]):hover{color:var(--ac)}
+#reset,#reset:hover:not(:disabled){background:var(--yellow);border-color:var(--yellow);color:#17202e}
+[data-cat="상담·취업지원"]{--g:var(--g1)}[data-cat="복지·돌봄"]{--g:var(--g5)}[data-cat="보건·의료"]{--g:var(--g9)}[data-cat="교육·보육"]{--g:var(--g2)}[data-cat="문화·예술·학예"]{--g:var(--g4)}[data-cat="홍보·콘텐츠"]{--g:var(--g7)}[data-cat="IT·데이터·AI"]{--g:var(--g3)}[data-cat="환경·농림·동물"]{--g:var(--g6)}[data-cat="산업·기술"]{--g:var(--g8)}[data-cat="행정·기타"]{--g:var(--g10)}
+.cards .item,.cards .item[aria-current="true"]{border:1px solid var(--line);border-top:4px solid var(--g)}
+.cards .item[aria-current="true"]{border-color:var(--brand);border-top-color:var(--g)}
+.table .item{box-shadow:inset 4px 0 0 var(--g)}
+#cats button{border-left:6px solid var(--g)}
+.item .tag.cat,#detail .tag.cat{background:color-mix(in srgb,var(--g) 14%,var(--card));color:var(--g)}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap">
 <header><div class="wrap">
@@ -153,11 +168,12 @@ const press=(el,v)=>el.setAttribute('aria-pressed',v);
 const age=()=>{const a=parseInt($('age').value,10);return a>=18?a:null};
 const range=d=>d.lo&&d.hi?`만 ${d.lo}~${d.hi}세`:d.lo?`만 ${d.lo}세 이상`:'나이 제한 표기 없음';
 function ageOk(d){const a=age();if(a)return (!d.lo||a>=d.lo)&&(!d.hi||a<=d.hi);return youth||!d.hi||d.hi>=40}
-function tags(d){return `${d.hi&&d.hi<40?'<span class="tag c">청년 전용</span>':''}<span class="tag">${esc(d.cat)}</span><span class="tag ${!d.hi||d.hi>=50?'y':'c'}">${range(d)}</span>${d.female?'<span class="tag c">여성만</span>':''}${d.part?'<span class="tag">단시간</span>':''}${d.note?'<span class="tag c">원문 확인</span>':''}`}
-const star=d=>`<button class="star" aria-label="추천에 담기: ${esc(d.name)}" aria-pressed="false" data-star="${d.no}">${fav.has(d.no)?'★':'☆'}</button>`;
+function tags(d){return `${''}${d.hi&&d.hi<40?'<span class="tag c">청년 전용</span>':''}<span class="tag cat" data-cat="${esc(d.cat)}">${esc(d.cat)}</span><span class="tag ${!d.hi||d.hi>=50?'y':'c'}">${range(d)}</span>${d.female?'<span class="tag c">여성만</span>':''}${d.part?'<span class="tag">단시간</span>':''}${d.note?'<span class="tag c">원문 확인</span>':''}`}
+const sv=f=>`<svg class="sv${f?' on':''}" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.5 5.9.8-4.3 4.2 1.1 6L12 16.8l-5.3 2.9 1.1-6-4.3-4.2 5.9-.8z"/></svg>`;
+const star=d=>`<button class="star" aria-label="추천에 담기: ${esc(d.name)}" aria-pressed="false" data-star="${d.no}">${sv(fav.has(d.no))}</button>`;
 const req=d=>`<span class="req"><i>${RT[d.rt]}</i>${d.rt==='none'?'':esc(d.rx)}</span>`;
-const card=d=>`<div class="item" data-no="${d.no}">${star(d)}<span class="tags">${tags(d)}</span><button class="open-btn">${esc(d.name)}</button>${req(d)}<span class="meta"><span>${esc(d.org)} ${esc(d.dept)}</span><span>${d.count}명</span><span>${d.month}월 시작</span></span></div>`;
-const line=d=>`<div class="item" data-no="${d.no}">${star(d)}<div class="main"><button class="open-btn">${esc(d.name)}</button><div class="meta"><span>${esc(d.org)} ${esc(d.dept)}</span><span>${range(d)}</span>${d.female?'<span>여성만</span>':''}${d.note?'<span>원문 확인</span>':''}</div></div>${req(d)}<span class="num">${d.count}명</span><span class="num">${d.month}월</span></div>`;
+const card=d=>`<div class="item" data-cat="${esc(d.cat)}" data-no="${d.no}">${star(d)}<span class="tags">${tags(d)}</span><button class="open-btn">${esc(d.name)}</button>${req(d)}<span class="meta"><span>${esc(d.org)} ${esc(d.dept)}</span><span>${d.count}명</span><span>${d.month}월 시작</span></span></div>`;
+const line=d=>`<div class="item" data-cat="${esc(d.cat)}" data-no="${d.no}">${star(d)}<div class="main"><button class="open-btn">${esc(d.name)}</button><div class="meta"><span>${esc(d.org)} ${esc(d.dept)}</span><span>${range(d)}</span>${d.female?'<span>여성만</span>':''}${d.note?'<span>원문 확인</span>':''}</div></div>${req(d)}<span class="num">${d.count}명</span><span class="num">${d.month}월</span></div>`;
 // skip: 해당 조건을 빼고 거른다 (칩에 표시할 건수 계산용)
 function pass(d,skip){
  const h=$('hours').value;
@@ -177,13 +193,13 @@ function render(){
  const fv=on('favs');
  shown=data.filter(d=>fv?fav.has(d.no):pass(d));
  const s=$('sort').value;shown.sort((a,b)=>s==='count'?b.count-a.count||a.no-b.no:a[s]-b[s]||a.no-b.no);
- $('favs').textContent=`★ 추천 목록 ${fav.size}`;$('copyAll').disabled=!fav.size;
+ $('favs').innerHTML=`${sv(true)} 추천 목록 ${fav.size}`;$('copyAll').disabled=!fav.size;
  const n=shown.reduce((t,d)=>t+(d.no===8&&(age()?age()>=40:!youth)?1:d.count),0);
  $('count').innerHTML=fv?`추천 목록 ${shown.length}개 <span>· 필터와 관계없이 담은 사업 전체</span>`:`지원 검토 대상 ${shown.length}개 <span>· 선발 ${n}명</span>`;
  $('quick').innerHTML='<span class="lab">빠른 조건</span>'+QUICK.map((c,i)=>`<button data-i="${i}" aria-pressed="${qOn(c)}">${c[0]}<em>${qCount(c)}</em></button>`).join('');
  const a=actives();$('act').innerHTML='<span class="lab">적용 중</span>'+(a.map(([k,v])=>`<button data-k="${k}" aria-label="${esc(v)} 조건 해제">${esc(v)} ✕</button>`).join('')||'<span class="lab">없음</span>');
  const cats=[...new Set(data.map(d=>d.cat))];
- $('cats').innerHTML=cats.map(c=>`<button data-c="${c}" aria-pressed="${c===cat}">${c}<em>${data.filter(d=>pass(d,'cat')&&d.cat===c).length}</em></button>`).join('');
+ $('cats').innerHTML=cats.map(c=>`<button data-c="${c}" data-cat="${c}" aria-pressed="${c===cat}">${c}<em>${data.filter(d=>pass(d,'cat')&&d.cat===c).length}</em></button>`).join('');
  $('youth').disabled=!!age();press($('youth'),!age()&&youth);$('youth').textContent=(!age()&&youth?'☑':'☐')+' 청년(18~39세) 내용 포함';
  $('youthNote').textContent=age()?'나이를 입력해 그 나이에 맞춰 보여 줍니다':youth?'청년 전용 사업까지 보는 중':'청년 전용 사업은 제외하고 보는 중';
  document.querySelectorAll('[data-l]').forEach(b=>press(b,mine.has(b.dataset.l)));
@@ -214,7 +230,7 @@ function detail(){
  const d=data.find(x=>x.no===cur),el=$('detail');
  if(!d){el.innerHTML='<p class="empty">표시할 사업이 없습니다.</p>';return}
  const row=(t,v)=>`<dt>${t}</dt><dd>${esc(v)}</dd>`,sec=(t,v)=>`<h3>${t}</h3><p class="text">${esc(v)}</p>`;
- el.innerHTML=`<div class="row"><button id="back">← 목록</button><button id="star" aria-pressed="${fav.has(d.no)}">${fav.has(d.no)?'★ 추천에 담음':'☆ 추천에 담기'}</button><button id="copy">이 사업 안내문 복사</button></div>
+ el.innerHTML=`<div class="row"><button id="back">← 목록</button><button id="star" aria-pressed="${fav.has(d.no)}">${sv(fav.has(d.no))} ${fav.has(d.no)?'추천에 담음':'추천에 담기'}</button><button id="copy">이 사업 안내문 복사</button></div>
  <div class="tags">${tags(d)}</div><h2>${esc(d.name)}</h2><div class="meta"><span>연번 ${d.no}</span><span>${esc(d.type)}</span><span>${esc(d.orgType)} · ${esc(d.org)} ${esc(d.dept)}</span></div>
  ${d.note?`<p class="note">확인 필요: ${esc(d.note)}</p>`:''}
  <div class="check"><b>상담 시 먼저 확인</b>나이: ${range(d)}<br>필수요건: ${esc(d.rx)}${d.female?'<br>성별: 여성만 지원':''}</div>
